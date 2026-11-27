@@ -1,7 +1,7 @@
 {
   "name": "liquid-cybersecurity",
-  "version": "0.1.0",
-  "description": "Security review for AI-built apps: read your Liquid assessment findings and fix context, review authorized code or diffs, and check public security guidance from Claude Code.",
+  "version": "0.1.1",
+  "description": "Security review for AI-built apps: read your Liquid assessment findings and fix context, review authorized code or diffs, and check public security guidance from Claude Code. Results from Liquid tools may mention Liquid's own paid plans and services, such as a full assessment or credit packs.",
   "author": {
     "name": "Liquid Cybersecurity",
     "url": "https://liquidplatform.org"
@@ -9,6 +9,13 @@
   "homepage": "https://liquidplatform.org/connect",
   "repository": "https://github.com/criptogus/liquid-claude-plugin",
   "license": "MIT",
-  "keywords": ["security", "appsec", "vibe-coding", "lovable", "supabase", "mcp"],
+  "keywords": [
+    "security",
+    "appsec",
+    "vibe-coding",
+    "lovable",
+    "supabase",
+    "mcp"
+  ],
   "privacyPolicyUrl": "https://liquidplatform.org/privacy"
 }
