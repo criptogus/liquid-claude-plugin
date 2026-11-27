@@ -1,0 +1,16 @@
+{
+  "name": "liquid",
+  "description": "Liquid Cybersecurity plugins for Claude Code by Zero Agency.",
+  "owner": {
+    "name": "Zero Agency",
+    "url": "https://liquidplatform.org"
+  },
+  "plugins": [
+    {
+      "name": "liquid-cybersecurity",
+      "source": "./",
+      "description": "Find, fix and prove security issues in AI-built apps with Liquid Cybersecurity.",
+      "version": "0.1.0"
+    }
+  ]
+}

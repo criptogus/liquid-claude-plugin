@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "liquid-public": {
+      "type": "http",
+      "url": "https://liquidplatform.org/api/mcp/public"
+    },
+    "liquid": {
+      "type": "http",
+      "url": "https://liquidplatform.org/api/mcp/corrections"
+    }
+  }
+}
