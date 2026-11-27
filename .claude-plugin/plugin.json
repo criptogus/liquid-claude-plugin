@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Security review for AI-built apps: read your Liquid assessment findings and fix context, review authorized code or diffs, and check public security guidance from Claude Code.",
   "author": {
-    "name": "Zero Agency",
+    "name": "Liquid Cybersecurity",
     "url": "https://liquidplatform.org"
   },
   "homepage": "https://liquidplatform.org/connect",
